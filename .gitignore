@@ -1,0 +1,9 @@
+
+# Image and dataset folders
+images/
+sample/
+uploads/
+
+# Large pickle files
+embeddings.pkl
+filenames.pkl
